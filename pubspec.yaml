@@ -1,0 +1,50 @@
+name: mo_wen
+description: 墨文 — 支持 Markdown、Word、PPT 文件阅读与编辑的安卓应用
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Markdown 渲染
+  flutter_markdown: ^0.7.3
+  markdown: ^7.2.2
+
+  # 文件选择
+  file_picker: ^8.1.2
+
+  # 文件路径
+  path_provider: ^2.1.3
+  path: ^1.9.0
+
+  # 状态管理
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+
+  # 字体
+  google_fonts: ^6.2.1
+
+  # 文件解析 (docx/pptx 本质是 ZIP)
+  archive: ^3.6.1
+  xml: ^6.5.0
+
+  # 权限
+  permission_handler: ^11.3.1
+
+  # 日期格式化
+  intl: ^0.19.0
+
+  # 图标
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
